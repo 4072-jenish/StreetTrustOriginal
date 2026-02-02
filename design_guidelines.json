@@ -1,0 +1,121 @@
+{
+  "identity": {
+    "name": "StreetCred",
+    "persona": "The Digital Town Square",
+    "tone": "Civic, Authentic, Transparent, Warm",
+    "description": "A platform that bridges the gap between informal street economy and public trust through digital verification."
+  },
+  "typography": {
+    "primary_font": "Public Sans",
+    "secondary_font": "Archivo Black",
+    "mono_font": "Space Mono",
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-black tracking-tighter uppercase leading-[0.9]",
+      "h2": "text-3xl md:text-5xl font-bold tracking-tight uppercase",
+      "h3": "text-xl md:text-2xl font-bold tracking-tight",
+      "body": "text-base md:text-lg font-normal leading-relaxed",
+      "caption": "text-xs md:text-sm font-mono uppercase tracking-widest"
+    },
+    "instructions": "Use Archivo Black for all major headings to mimic street signage. Use Public Sans for body text for maximum legibility. Use Space Mono for data points like coordinates, license numbers, and timestamps."
+  },
+  "colors": {
+    "palette": {
+      "primary": "#0F172A",
+      "secondary": "#F59E0B",
+      "background": "#FAFAF9",
+      "surface": "#FFFFFF",
+      "success": "#059669",
+      "warning": "#D97706",
+      "error": "#DC2626",
+      "text_primary": "#1C1917",
+      "text_secondary": "#57534E",
+      "border": "#E7E5E4"
+    },
+    "usage": {
+      "primary": "Main headings, heavy borders, footer backgrounds (The Asphalt)",
+      "secondary": "Call to actions, highlights, active states (The Street Light)",
+      "background": "Global page background (The Pavement/Paper)",
+      "surface": "Cards, modals, panels (The Permit)",
+      "success": "Verified badges, high trust scores",
+      "warning": "Pending verification, medium trust",
+      "error": "Unverified, low trust"
+    }
+  },
+  "visual_enhancers": {
+    "textures": {
+      "noise": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E\")",
+      "paper": "Subtle grain overlay on all 'surface' elements to mimic physical permits."
+    },
+    "borders": {
+      "style": "solid",
+      "width": "2px",
+      "radius": "rounded-sm",
+      "color": "border-primary/10"
+    },
+    "shadows": {
+      "card": "4px 4px 0px 0px #0F172A",
+      "hover": "2px 2px 0px 0px #0F172A",
+      "active": "0px 0px 0px 0px #0F172A"
+    }
+  },
+  "layout_strategy": {
+    "grid": "Simple 12-column grid, but use 'Bento' style for dashboard and profile summaries.",
+    "spacing": "Generous padding (p-6, p-8) to allow content to breathe. Avoid clutter.",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-primary/90 rounded-full px-8 py-3 font-bold uppercase tracking-wide transition-all hover:scale-105 active:scale-95 shadow-lg",
+      "secondary": "bg-white text-primary border-2 border-primary hover:bg-gray-50 rounded-full px-8 py-3 font-bold uppercase tracking-wide transition-all shadow-[4px_4px_0px_0px_#0F172A] hover:shadow-[2px_2px_0px_0px_#0F172A] active:translate-x-[2px] active:translate-y-[2px] active:shadow-none"
+    },
+    "cards": {
+      "vendor_card": "bg-white border-2 border-primary/10 rounded-xl overflow-hidden hover:border-primary/30 transition-colors group relative",
+      "trust_badge": "inline-flex items-center gap-2 px-3 py-1 rounded-full font-mono text-xs font-bold uppercase tracking-wider border border-current"
+    },
+    "inputs": {
+      "style": "bg-white border-2 border-gray-200 focus:border-primary rounded-lg px-4 py-3 outline-none transition-colors font-medium placeholder:text-gray-400"
+    }
+  },
+  "motion": {
+    "hover": "transition-all duration-200 ease-out",
+    "entrance": "animate-in fade-in slide-in-from-bottom-4 duration-500",
+    "stagger": "stagger-children"
+  },
+  "image_urls": {
+    "hero_background": "https://images.unsplash.com/photo-1585574362839-63b0c1b09ad4?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "vendor_cooking": "https://images.unsplash.com/photo-1589553288887-3ee1f709e119?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "vendor_noodles": "https://images.unsplash.com/photo-1628432021231-4bbd431e6a04?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "vendor_smiling": "https://images.pexels.com/photos/5920774/pexels-photo-5920774.jpeg",
+    "food_truck": "https://images.unsplash.com/photo-1768314845819-2f015b7f3b1c?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "crowd": "https://images.unsplash.com/photo-1662102073441-5d0a40a157e8?crop=entropy&cs=srgb&fm=jpg&q=85"
+  },
+  "instructions_to_main_agent": [
+    "Implement the 'Rubber Stamp' visual for verification badges. It should look like ink on paper.",
+    "Use the 'Archive Black' font for all vendor names and page titles to give it a street-sign feel.",
+    "Do not use standard shadows. Use the 'hard shadow' (box-shadow: 4px 4px 0px 0px #000) for buttons and cards to give a tactile, pop-art feel.",
+    "The 'Trust Score' should not be a star rating. It should be a 'Trust Level' (e.g., 'Newcomer', 'Regular', 'Community Pillar') displayed with a progress bar or gauge.",
+    "For the map, if possible, use a custom style that simplifies roads and highlights vendor locations with large, custom pins.",
+    "Ensure all forms (Vendor Registration) feel like filling out a simplified, friendly government form. Clear labels, big inputs.",
+    "Use the 'noise' texture overlay on the main background to reduce digital sterility."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) sparingly, prefer solid 'paper' surfaces for this specific brand.",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}

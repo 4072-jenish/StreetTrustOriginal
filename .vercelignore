@@ -1,0 +1,5 @@
+# Exclude backend from Vercel builds
+backend/
+
+# Also explicitly ignore backend lockfile
+backend/package-lock.json
